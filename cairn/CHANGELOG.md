@@ -1,5 +1,15 @@
 # Cairn changelog
 
+## 4.0.3 - 2026-11-28 01:01 PST (Pacific)
+
+- Set up or connect an AWS Pool from Fleet, track setup progress, recover expired AWS sign-ins, and see what is blocking a task before dispatch.
+- Search Fleet logs, filter Activity by task, and compare two runs side by side. Activity keeps showing the last confirmed run state during reconnects.
+- Review exact Fleet attempts, approvals, and verification receipts from paired Activity. Recover eligible tasks on another worker and review their saved Git changes in an isolated checkout.
+- Use the Fleet sample project on this Mac or a provisioned worker, and check available capacity before choosing where to run.
+- Pin and rename task tabs, reuse prompt templates, preview remote project folders, and reopen a task’s attached terminal.
+- Repair stalled AWS Pool workers from Fleet, with improved automatic recovery during lease renewals and image updates.
+- Reduce processing overhead when opening and searching session history and when merging or exporting notes.
+
 ## 4.0.2 - 2026-11-27 11:12 PST (Pacific)
 
 - Fix a loop where paired Mac workers repeatedly disconnected after the jump host accepted their connection.
