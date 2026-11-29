@@ -1,5 +1,10 @@
 # Cairn changelog
 
+## 4.0.4 - 2026-11-28 18:51 PST (Pacific)
+
+- Keep Cell responsive while Fleet checks saved recovery records at startup and during attachment refresh.
+- Open About faster with a shorter release-note reel, and browse the full archive from the same window.
+
 ## 4.0.3 - 2026-11-28 01:01 PST (Pacific)
 
 - Set up or connect an AWS Pool from Fleet, track setup progress, recover expired AWS sign-ins, and see what is blocking a task before dispatch.
