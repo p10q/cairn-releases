@@ -1,10 +1,10 @@
 {
-  "tag": "macos-4.0.4",
-  "name": "Cell-4.0.4.dmg",
-  "sha256": "614e30f2794c0ec124f196e4f7239c70f9798acbd89457da71f7ad6daa2c585f",
-  "length": 409925494,
+  "tag": "macos-4.0.5",
+  "name": "Cell-4.0.5.dmg",
+  "sha256": "b6be7b93a91f7bf4f8a6bd4cbd0c32969bfaffcf387ace4288b947aa80a9de28",
+  "length": 414103055,
   "paths": [
-    "48bdc09aba22edc735b58965eceb5341c9dff9a067999d55d0956e92e53c1a3e/Cell-4.0.4.dmg",
+    "48bdc09aba22edc735b58965eceb5341c9dff9a067999d55d0956e92e53c1a3e/Cell-4.0.5.dmg",
     "cairn/Cairn-latest.dmg"
   ]
 }

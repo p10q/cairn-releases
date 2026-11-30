@@ -1,5 +1,15 @@
 # Cairn changelog
 
+## 4.0.5 - 2026-11-29 14:45 PST (Pacific)
+
+- Add Supervisor rules, session monitoring, recovery history, and inline controls for recovering interrupted agent sessions and relieving host pressure.
+- Recover saved AWS pools and interrupted image preparation, clarify readiness actions, keep background refresh quiet, and continue setup and task actions after a configurable countdown with visible execution progress.
+- Offer Build Steward 0.8.5 in App Plugins, with a Host column for local and remote builds, routing details, remote build-log output, and result-receipt paths.
+- Improve agent, SSH, and jump-host reliability around cancellation, timeouts, connection cleanup, and bounded output.
+- Preserve more imported Notes content and Gemini session history, and report transcript read failures more clearly.
+- Improve Studio geometry and seam handling, drawing text layout and exact dashed strokes, terminal configuration validation, and build-resource provenance.
+- Keep Markdown in its dedicated preview and register additional supported image formats as optional viewers.
+
 ## 4.0.4 - 2026-11-28 18:51 PST (Pacific)
 
 - Keep Cell responsive while Fleet checks saved recovery records at startup and during attachment refresh.
