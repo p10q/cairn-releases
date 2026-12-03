@@ -1,5 +1,15 @@
 # Cairn changelog
 
+## 4.0.6 - 2026-12-02 21:53 PST (Pacific)
+
+- Review workspaces with passive terminal previews, keep the ones you need, and confirm closure of finished sessions on Mac, iPhone, and iPad.
+- Add a tabbed Note Editor with Markdown formatting, source editing, local version history, export, and more reliable draft recovery across devices.
+- Improve AWS worker isolation, connection security, task progress, and recovery after interrupted setup or lost workers.
+- Add editable daily AWS spending thresholds and improve cost estimates and historical spending reports.
+- Make loading indicators, search, controls, status badges, and recovery screens more consistent and accessible across Mac panels.
+- Select the next workspace in its navigator group after closing a terminal, and improve terminal process cleanup and agent-session reliability.
+- Improve Studio precision and simulation behavior, and reduce repeated work during app builds.
+
 ## 4.0.5 - 2026-11-29 14:45 PST (Pacific)
 
 - Add Supervisor rules, session monitoring, recovery history, and inline controls for recovering interrupted agent sessions and relieving host pressure.
