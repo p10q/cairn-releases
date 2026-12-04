@@ -1,5 +1,13 @@
 # Cairn changelog
 
+## 4.0.7 - 2026-12-03 20:03 PST (Pacific)
+
+- Keep the cursor in a note title while typing and saving inline edits.
+- Create a new task repository from its prompt without leaving the worker setup flow.
+- Improve AWS worker authentication and support validated temporary credentials that omit an expiration time.
+- Keep worker terminals available through task completion and retention, and open new shells after worker preparation.
+- Improve worker result uploads, downloads, enrollment recovery, and failure reporting.
+
 ## 4.0.6 - 2026-12-02 21:53 PST (Pacific)
 
 - Review workspaces with passive terminal previews, keep the ones you need, and confirm closure of finished sessions on Mac, iPhone, and iPad.
