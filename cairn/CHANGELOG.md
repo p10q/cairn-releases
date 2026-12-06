@@ -1,5 +1,13 @@
 # Cairn changelog
 
+## 4.0.8 - 2026-12-05 07:53 PST (Pacific)
+
+- Add optional Stack Inactive Cards settings for Local Workspaces and Remote Hosts. Expand consecutive idle cards in place while keeping working, attention-needed, pinned, and selected workspaces visible.
+- Keep workspace review responsive while stopping terminals with heavy output.
+- Improve AWS worker readiness, repair, and task recovery flows.
+- Keep remote tasks and result transfers moving across coordinator restarts and capacity limits.
+- Update worker image security packages.
+
 ## 4.0.7 - 2026-12-03 20:03 PST (Pacific)
 
 - Keep the cursor in a note title while typing and saving inline edits.
