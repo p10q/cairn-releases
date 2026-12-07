@@ -1,5 +1,16 @@
 # Cairn changelog
 
+## 4.0.9 - 2026-12-06 03:09 PST (Pacific)
+
+- Keep collapsed inactive workspace groups from overlapping neighboring directory headings during updates and expansion.
+- Give replacement terminal views fresh identities so remote previews can find them.
+- Open new Fleet panels on AWS Pool and retain task history when switching pools.
+- Retry failed or interrupted AWS tasks with their original instructions, reconnect older tasks to their original pool, and recover submissions whose acknowledgement was lost.
+- Stream the live conversation and open the first worker shell directly.
+- Make automatic continuation count elapsed time and expose the daily spending threshold in pool maintenance, with a $100 default for new pools.
+- Prevent competing preparation paths and retain transfer progress across coordinator restarts and spending-threshold changes.
+- Improve worker cancellation, recover full notification backlogs after coordinator restarts, and explain when a saved result cannot yet be verified. Recover worker shell operations after gateway timeouts and refresh worker information before sending the next shell request.
+
 ## 4.0.8 - 2026-12-05 07:53 PST (Pacific)
 
 - Add optional Stack Inactive Cards settings for Local Workspaces and Remote Hosts. Expand consecutive idle cards in place while keeping working, attention-needed, pinned, and selected workspaces visible.
