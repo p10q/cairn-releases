@@ -1,5 +1,18 @@
 # Cairn changelog
 
+## 4.0.10 - 2026-12-07 01:08 PST (Pacific)
+
+- Reduce launch and history stalls by deferring hidden views and moving audit retention, cleanup restoration, and history discovery off the main thread.
+- Stop hidden navigator polling, bound timeline drawing and retained caches, and avoid repeatedly copying workspace and directory data.
+- Bound remote process shutdown and diagnostic capture, preserve tunnel ownership when verification is inconclusive, and discard stale project checks.
+- Improve terminal EOF and shutdown handling, clipboard permission ordering, drag-and-drop recovery, and command metadata decoding.
+- Cancel obsolete plugin actions, bound panel search results, preserve independently updated labels, and restore browser console clearing after process recovery.
+- Respect the retry interval when cloud cost verification fails, and keep unavailable estimates explicit until verification succeeds.
+- Batch worker status lookups while retaining each worker's task identity and ownership checks.
+- Start eligible Fleet continuation actions with a three-second countdown, with the saved delay setting taking precedence.
+- Require private connectivity before deploying new cloud worker pools, with an in-place recheck when setup is incomplete.
+- Recover closed worker shells and stop expired shell requests from blocking later work, while preserving uncertain input without sending it again.
+
 ## 4.0.9 - 2026-12-06 03:09 PST (Pacific)
 
 - Keep collapsed inactive workspace groups from overlapping neighboring directory headings during updates and expansion.
