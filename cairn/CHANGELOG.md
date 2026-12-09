@@ -1,5 +1,14 @@
 # Cairn changelog
 
+## 4.1.0 - 2026-12-08 16:22 PST (Pacific)
+
+- Keep AWS Fleet tasks in persistent shared tabs, with saved drafts, searchable task history, and a clear route back to submitted work.
+- Read and copy completed task responses in the task panel, preview saved result files, and reopen downloaded results offline.
+- Preserve cloud terminal output after a task finishes, and keep retained shells tied to their original task and worker.
+- Improve task conversations, checkpoint recovery, and repository selection while protecting captured input from accidental changes or duplicate submission.
+- Retain Fleet setup and connection drafts, show validation beside the affected fields, and resume preparation after recoverable failures.
+- Guide older worker pools through private setup and tie repair actions to the configuration that was reviewed.
+
 ## 4.0.10 - 2026-12-07 01:08 PST (Pacific)
 
 - Reduce launch and history stalls by deferring hidden views and moving audit retention, cleanup restoration, and history discovery off the main thread.
