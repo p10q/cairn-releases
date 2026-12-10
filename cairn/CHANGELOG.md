@@ -1,5 +1,18 @@
 # Cairn changelog
 
+## 4.1.1 - 2026-12-10 03:04 PST (Pacific)
+
+- Reconnect to saved AWS Pools through private Fargate connectors, and keep stale local certificates from blocking a verified connection.
+- Recover expired AWS sign-in while setting up or reconnecting a pool, preserve saved deployments when metadata cannot load, and refresh unchanged pools without rebuilding their images.
+- Start fresh in Fleet by archiving local tasks, drafts, results, and connection state while keeping project files and AWS infrastructure intact.
+- Recreate missing result review worktrees and checkpoint previews from verified saved files, and keep retained operations tied to the worker image that ran them.
+- Simplify the Fleet task sidebar and select AWS Pool by default for new tasks.
+- Strengthen private pool recovery and cleanup, improve connector cost estimates, and verify app identity and source freshness before installation.
+- Restore typing in session history search and open selected sessions immediately.
+- Reduce overhead when creating workspaces in quick succession.
+
+- Add Mac-side support for paired Fleet browsing, reviewed stop and cancellation requests, and task notifications.
+
 ## 4.1.0 - 2026-12-08 16:22 PST (Pacific)
 
 - Keep AWS Fleet tasks in persistent shared tabs, with saved drafts, searchable task history, and a clear route back to submitted work.
