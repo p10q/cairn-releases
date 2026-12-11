@@ -1,5 +1,16 @@
 # Cairn changelog
 
+## 4.1.2 - 2026-12-11 03:12 PST (Pacific)
+
+- Open sessions directly from history rows, the search bar, or recent searches. A single matching thread can launch directly, and combined workspaces select the correct terminal pane, including maximized splits.
+- Scan recent searches with last-used times and individual removal. Keep the session you actually opened among saved matches, and show the menu immediately while launch targets are checked.
+- Find sessions by ID or agent key, copy session IDs from row menus, choose results with the arrow keys and Return, and search older sessions from an empty result without losing your query or filters.
+- Keep completed search results stable during background refreshes. Clear old results and show progress for new queries, explain session and thread counts, and keep linked children beneath their parent when sorting.
+- Keep transcript searches and workspace refreshes responsive as history grows, and reuse transcript search results while the index is unchanged.
+- Keep history rows readable in narrow panes with stacked metadata, a compact sort menu, and shorter filter labels.
+- Group Fleet task history by status with search, and preserve the last verified execution status when a refresh fails.
+- Preserve existing settings, workspaces, and Fleet state through the Cell data-folder migration.
+
 ## 4.1.1 - 2026-12-10 03:04 PST (Pacific)
 
 - Reconnect to saved AWS Pools through private Fargate connectors, and keep stale local certificates from blocking a verified connection.
