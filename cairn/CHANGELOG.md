@@ -1,5 +1,23 @@
 # Cairn changelog
 
+## 4.2.0 - 2026-12-15 06:22 PST (Pacific)
+
+- Add a standalone Linux server and CLI with worker-owned terminals, durable command recovery, and private connections between services.
+- Restore saved browser workspace layouts, attach to ready terminals, search retained terminal output, and inspect saved terminal screens after reconnecting.
+- Create and edit server-backed Notes, browse attachments, search content, and review native archive imports before copying data.
+- Browse exact Agent Library revisions and edit saved personas with guarded recovery. Keep disabled entries visible for inspection without enabling execution.
+- Review workflows and routines in Agents, inspect their recorded outcomes, and keep server-owned timers and alarms running while clients are disconnected. Create one-time alarms in Clock.
+- Search current server records, open verified artifact text, and inspect worker attention, resource usage, recovery details, and server provenance from the browser.
+- Offer an optional Getting started tour with reviewed server-backed setup actions.
+- Make browser clicks more reliable after scrolling and reject obscured targets. Improve phone detail drawers, pane selection, copying, and in-pane search.
+- Keep history search responsive while transcript coverage is checked, and preserve readable panel buttons and icon-only layouts when the theme changes.
+- Update the bundled Browser Bridge for current Chrome and Playwright MCP, and distinguish an available update from an update awaiting Reload in Chrome.
+- Keep Slack workspace and sign-in origins user-approved, and strengthen release privacy checks.
+- Keep workspace navigation responsive during restore and refresh by deferring work for hidden panels.
+- Offer Retry and Skip when a workspace review cannot confirm closure, and explain when stopped terminals may appear blank.
+- Show matching session history when workspace search finds no workspace matches, and show session metadata matches without waiting for transcript search.
+- Inspect reported checks for the selected run attempt in the browser, and inspect recorded credential bindings through the authenticated server API and CLI without exposing secrets.
+
 ## 4.1.2 - 2026-12-11 03:12 PST (Pacific)
 
 - Open sessions directly from history rows, the search bar, or recent searches. A single matching thread can launch directly, and combined workspaces select the correct terminal pane, including maximized splits.
