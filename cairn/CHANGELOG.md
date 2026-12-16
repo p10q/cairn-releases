@@ -1,5 +1,18 @@
 # Cairn changelog
 
+## 4.2.1 - 2026-12-16 05:45 PST (Pacific)
+
+- Filter the Navigator to active or inactive workspaces, configure activity categories and Ready lookback windows up to four weeks, and review only the filtered results.
+- Wake saved terminals when reviewing restored workspaces, show loading and connection recovery in the preview, and keep Close unavailable until the preview has loaded.
+- Keep reviewing workspaces while earlier closes finish, and close their terminal jobs more reliably.
+- Prevent a startup crash when Navigator activity loads while the workspace canvas is opening.
+- Speed up session history searches, including Unicode text, reduce repeated work when reading session titles, progress, and terminal activity, and prevent oversized text limits from crashing history cleanup.
+- Reduce temporary memory use while streaming agent events and recover missing enabled memory-protection helpers in the background.
+- Inspect the recorded credential and budget decision for a selected run in the browser without exposing secrets or treating historical decisions as current permission.
+- Keep browser room renames tied to the reviewed room and improve recovery when its context changes.
+- Show Linux dependency notices and reproduced build provenance in About, and keep the browser terminal codec aligned with the packaged server.
+- Refresh bundled Fleet security dependencies and improve server-tool build caching and completed-test cleanup.
+
 ## 4.2.0 - 2026-12-15 06:22 PST (Pacific)
 
 - Add a standalone Linux server and CLI with worker-owned terminals, durable command recovery, and private connections between services.
