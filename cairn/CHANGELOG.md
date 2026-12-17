@@ -1,5 +1,14 @@
 # Cairn changelog
 
+## 4.2.2 - 2026-12-16 23:55 PST (Pacific)
+
+- Reduce repeated work when refreshing Workspace Navigator cards, including split panes, session history, remote host labels, and scan cues.
+- Move the macOS permissions reminder out of the initial launch callback and avoid duplicate permission probes.
+- Handle colliding short directory labels and ignore invalid terminal timer readings.
+- Warm upcoming Workspace Review previews in the background while preserving workspace attention state and terminal grid layout.
+- Improve recovery when the browser routine inspector's worker or selected run changes, and bundle the Fleet service as an optimized build.
+- Filter recorded worker usage by agent definition and limit browser search to tasks.
+
 ## 4.2.1 - 2026-12-16 05:45 PST (Pacific)
 
 - Filter the Navigator to active or inactive workspaces, configure activity categories and Ready lookback windows up to four weeks, and review only the filtered results.
