@@ -1,5 +1,14 @@
 # Cairn changelog
 
+## 4.2.3 - 2026-12-17 13:05 PST (Pacific)
+
+- Reduce terminal stalls and excess CPU use during process tracking and stalled agent connections, and refresh outdated desktop agents after installation.
+- Restore saved browser workspace layouts and split proportions in read-only sessions, explain when another viewer holds terminal input, and require a focused tab before splitting.
+- Keep recorded output available when switching back from the screen view and improve discovery of retained history.
+- Preview verified plain-text note attachments and keep directory filters, results, and page cursors consistent when a refresh fails.
+- Preserve verified routine firings when retrying the next page, clarify recorded task and run states, and show agent definition revisions in Usage.
+- Open supported review forms from command search and keep legacy import destinations outside the source directory.
+
 ## 4.2.2 - 2026-12-16 23:55 PST (Pacific)
 
 - Reduce repeated work when refreshing Workspace Navigator cards, including split panes, session history, remote host labels, and scan cues.
