@@ -3,14 +3,14 @@
     <channel>
         <title>Cell</title>
         <item>
-            <title>4.2.3</title>
-            <pubDate>Fri, 18 Dec 2026 01:03:12 -0800</pubDate>
+            <title>4.2.4</title>
+            <pubDate>Sat, 19 Dec 2026 02:43:32 -0800</pubDate>
             <link>https://p10q.com/#cairn</link>
-            <sparkle:version>152</sparkle:version>
-            <sparkle:shortVersionString>4.2.3</sparkle:shortVersionString>
+            <sparkle:version>153</sparkle:version>
+            <sparkle:shortVersionString>4.2.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://updates.p10q.com/48bdc09aba22edc735b58965eceb5341c9dff9a067999d55d0956e92e53c1a3e/Cell-4.2.3.dmg" length="419074512" type="application/octet-stream" sparkle:edSignature="MkKlfV+L86ckAdpuxmsojLYUOHFsIRhSyFASB5YZ9D3BngCXLv5IdOn2+hbXXZyh0fZgL2Uox/dhRD+sIocnBA=="/>
+            <enclosure url="https://updates.p10q.com/48bdc09aba22edc735b58965eceb5341c9dff9a067999d55d0956e92e53c1a3e/Cell-4.2.4.dmg" length="419987756" type="application/octet-stream" sparkle:edSignature="DEyZqhJlwrZOLHHjzPia65Dz7k4e5gM7a33HZydP8dGqGwJj7xiGa5oTz4M9+ZQbffhCbGZvWK0jKhtY9oxZAA=="/>
         </item>
     </channel>
 </rss>

@@ -1,5 +1,15 @@
 # Cairn changelog
 
+## 4.2.4 - 2026-12-18 21:45 PST (Pacific)
+
+- Search complete session transcripts, exclude internal approval reviews from history, and show session timestamps during workspace review.
+- Keep memory protection polling off the main thread so the desktop remains responsive.
+- Preserve remote terminal routing and verified history ownership through reconnects, and improve browser terminal paste, Delete, Ctrl, and Shift-Tab handling.
+- Review retained unified patch artifacts and preview verified PNG note attachments in the browser.
+- Attach reviewed Knowledge evidence to room submissions, manage owner-reviewed Memory context spaces, and preserve complete room message requests.
+- Create disabled routines from reviewed workflows and create Library definitions from reviewed profiles.
+- Open room creation from command search and preserve required notices in standalone Linux packages.
+
 ## 4.2.3 - 2026-12-17 13:05 PST (Pacific)
 
 - Reduce terminal stalls and excess CPU use during process tracking and stalled agent connections, and refresh outdated desktop agents after installation.
