@@ -1,5 +1,23 @@
 # Cairn changelog
 
+## 4.2.5 - 2026-12-19 15:16 PST (Pacific)
+
+### Agents & automation
+
+- Create and edit execution Profiles in the browser Library, review changes before saving, and archive Profiles with a confirmation step.
+- Re-pin Definition drafts to a reviewed Profile revision and inspect the changes before saving.
+- Guide the first room setup in the browser when no room has been created yet.
+
+### Fleet & remote access
+
+- Check remote server software against this Cell app, update it from the host screen, and distinguish installed files from running service readiness.
+- Keep remote host checks explicit, make Agent Server easier to find, and simplify the remote workspace launcher.
+
+### Interface & accessibility
+
+- Match the browser's default light theme and Cell branding to the native app, retain Dark and Solarized options, and improve navigation on narrow screens.
+- Group release history into recurring product themes in the About window and public changelog.
+
 ## 4.2.4 - 2026-12-18 21:45 PST (Pacific)
 
 ### Agents & automation
