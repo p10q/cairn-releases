@@ -1,5 +1,49 @@
 # Cairn changelog
 
+## 4.2.6 - 2026-12-23 00:04 PST (Pacific)
+
+### Workspaces & terminals
+
+- Browse local and server-owned terminal sessions in Sessions, with host, agent, and attention filters.
+- Open server-owned terminals in native workspaces and reconnect to the original execution after a disconnect.
+- Keep confirmed stopped, exited, and failed session outcomes visible, and recover rejected launch drafts without losing retry details.
+- Preserve completed sessions and saved command receipts during server maintenance and session retirement.
+
+### Agents & automation
+
+- Choose and review explicit model settings when creating a Definition in the browser Library.
+- Use an optional coordination board alongside terminal sessions, with independent history pagination and posting drafts.
+- Start new work in Sessions instead of legacy Rooms, routines, and workflow launchers.
+- Improve browser session recovery and Codex access to the tools assigned to a run.
+- Browse and search server-owned Memory in the native Library, with read-only records and clear connection and stale-data status.
+
+### Fleet & remote access
+
+- Let Agent Server hosts renew Codex credentials through their own AWS profiles, with organization-specific sign-in supplied separately.
+- Sync and renew a selected local Codex credential profile when using Mac-managed credentials, and check adapter compatibility during host maintenance.
+- Stop active Agent Server runs from Remote Hosts and see specific server sync blockers and worker maintenance failures.
+
+### History & search
+
+- Match whole ticket identifiers precisely, including copied ticket dashes; browser search uses this precision when supported by the server.
+- Honor quoted phrases, multiple search words, and directory filters consistently in native history search, and rank direct task matches ahead of incidental mentions.
+- Preserve file references during deeper transcript searches, identify incomplete result pages, and retry failed searches with the same query.
+
+### Interface & accessibility
+
+- Simplify Agent Server navigation and reveal record types, details, diagnostics, and maintenance controls when needed.
+- Align browser page spacing and directory selectors with the surrounding workspace forms.
+- Align disclosure sections and segmented controls consistently across macOS panels.
+- Keep browser notices in a stable position and suppress brief connection-status flashes.
+
+### Performance & reliability
+
+- Reuse the SSH connection when opening Agent Server workspaces to reduce connection setup.
+- Keep the newest coordination board response when reads overlap or hosts change.
+- Refresh Agent Server browser assets reliably after upgrades and allow large asset downloads to continue while making progress.
+- Validate workflow schemas and routine inputs before accepting orchestration state.
+- Reject incompatible or mismatched remote session replies before caching them, and keep browser session selections tied to their original host.
+
 ## 4.2.5 - 2026-12-19 15:16 PST (Pacific)
 
 ### Agents & automation
