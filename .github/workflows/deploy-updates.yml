@@ -50,6 +50,12 @@ jobs:
             mkdir -p "_site/$(dirname "$destination")"
             cp "$asset_file" "_site/$destination"
           done < <(jq -er '.paths[]' "$manifest")
+          mkdir -p _site/cell
+          cp _site/cairn/CHANGELOG.md _site/cell/CHANGELOG.md
+          cp _site/cairn/appcast.xml _site/cell/appcast.xml
+          cp _site/index.html _site/cell/index.html
+          site_bytes="$(du -sb _site | cut -f1)"
+          (( site_bytes < 1000000000 )) || { echo 'Update site exceeds the 1 GB Pages limit.' >&2; exit 1; }
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b
         with:

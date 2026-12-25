@@ -1,5 +1,5 @@
 name: Feature request
-description: Suggest an improvement to Cairn
+description: Suggest an improvement to Cell
 title: "[Feature] "
 labels:
   - enhancement
@@ -7,15 +7,15 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for helping improve Cairn. Feature requests are public, so do not include private terminal contents, credentials, license information, or other sensitive details.
+        Thanks for helping improve Cell. Feature requests are public, so do not include private terminal contents, credentials, license information, or other sensitive details.
 
   - type: dropdown
     id: platform
     attributes:
       label: Affected app
       options:
-        - Cairn for macOS
-        - Cairn for iOS
+        - Cell for macOS
+        - Cell Remote for iOS
         - Both
     validations:
       required: true
@@ -32,7 +32,7 @@ body:
     id: proposal
     attributes:
       label: Proposed improvement
-      description: Describe how you would like Cairn to address the problem.
+      description: Describe how you would like Cell to address the problem.
     validations:
       required: true
 

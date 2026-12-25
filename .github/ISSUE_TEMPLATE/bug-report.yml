@@ -1,5 +1,5 @@
 name: Bug report
-description: Report something in Cairn that is broken or behaves unexpectedly
+description: Report something in Cell that is broken or behaves unexpectedly
 title: "[Bug] "
 labels:
   - bug
@@ -7,16 +7,16 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for reporting a Cairn problem. This report will be public.
+        Thanks for reporting a Cell problem. This report will be public.
 
-        Do not include terminal contents, license keys, pairing codes, QR-code screenshots, SSH keys, AWS credentials, or other private information. For a report that must remain private, use [Cairn Support](https://p10q.com/cairn/support/).
+        Do not include terminal contents, license keys, pairing codes, QR-code screenshots, SSH keys, AWS credentials, or other private information. For a report that must remain private, use [Cell Support](https://p10q.com/cell/support/).
 
   - type: input
     id: version
     attributes:
-      label: Cairn version
-      description: Find this in Cairn > About Cairn.
-      placeholder: 1.3.1
+      label: Cell version
+      description: Find this in Cell > About Cell.
+      placeholder: 4.2.6
     validations:
       required: true
 
@@ -25,8 +25,8 @@ body:
     attributes:
       label: Affected app
       options:
-        - Cairn for macOS
-        - Cairn for iOS
+        - Cell for macOS
+        - Cell Remote for iOS
         - Both
     validations:
       required: true
@@ -64,7 +64,7 @@ body:
     id: expected
     attributes:
       label: Expected behavior
-      description: What did you expect Cairn to do?
+      description: What did you expect Cell to do?
     validations:
       required: true
 

@@ -1,4 +1,4 @@
-# Cairn changelog
+# Cell changelog
 
 ## 4.2.6 - 2026-12-23 00:04 PST (Pacific)
 
