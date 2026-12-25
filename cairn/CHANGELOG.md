@@ -1,5 +1,46 @@
 # Cell changelog
 
+## 4.2.7 - 2026-12-25 09:33 PST (Pacific)
+
+### Workspaces & terminals
+
+- Close a group of workspaces or all workspaces on a computer directly from the navigator menu.
+- See live closing and failure counts while queued closes finish, including after dismissing Review Workspaces.
+- Fix a crash when closing terminal previews in Review Workspaces, including the final review card.
+- Preserve nested workspace split sizes and open the exact terminal selected from a host in the browser.
+
+### Agents & automation
+
+- Coordinate teams across enrolled private Linux hosts, with separate agent roles, dependencies, execution limits, and checked handoffs.
+- Review team plans and follow their progress in the browser, or start a single agent or terminal directly from a selected host.
+
+### Fleet & remote access
+
+- Follow server installation progress and inspect the last completed stage when maintenance fails.
+- Reinstall server software while preserving data, and preview repository cleanup before explicitly selecting folders for removal.
+- Close managed sessions safely before remote software updates and keep maintenance available while sessions drain.
+
+### History & search
+
+- Keep the matching phrase visible in retained terminal history excerpts when surrounding output is unusually large.
+- Preserve history selections, search positions, and output pagination while reloading or retrying offline.
+
+### Notes & files
+
+- Verify browser downloads against the selected note attachment and preserve keyboard focus when choosing patch files.
+
+### Interface & accessibility
+
+- Restore browser Projects settings and recover About and credential setup after server authority changes.
+- Keep keyboard tab actions, row selections, and pagination controls aligned with the records currently shown.
+- Hide retired commands from terminal-first command discovery.
+
+### Performance & reliability
+
+- Keep browser refreshes steady and prevent overlapping background requests from replacing newer results.
+- Improve remote session recovery, resource monitoring, and validation of worker execution observations.
+- Keep credential material out of native terminal launch checks.
+
 ## 4.2.6 - 2026-12-23 00:04 PST (Pacific)
 
 ### Workspaces & terminals
