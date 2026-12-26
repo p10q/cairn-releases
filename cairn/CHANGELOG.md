@@ -1,5 +1,57 @@
 # Cell changelog
 
+## 4.2.8 - 2026-12-26 07:06 PST (Pacific)
+
+### Workspaces & terminals
+
+- Arrange browser work in persistent split panes and tabs, with workspace navigation and layouts adapted to smaller screens.
+- Keep terminal panes attached and preserve typed input while session catalogs refresh or dock focus changes.
+- Enter composed Unicode text in browser terminals and read a frozen copy of terminal output without changing live input.
+- Open a new terminal from every browser dock layout and check launch capabilities before submitting it.
+- Recover unavailable launch directories before starting work instead of leaving a failed session behind.
+- Review and publish native workspace snapshots for display through the connected server.
+- Track bulk workspace closes in the background, review remote failures, and retry failed closes while other workspaces finish closing.
+
+### Agents & automation
+
+- Review credential-backed session launches in the desktop app and carry approved credentials through the private worker launch path.
+- Check worker adapter readiness and keep launch approvals tied to the reviewed request and selected host.
+- Review browser work against the loaded native page, with explicit approval before sharing page content.
+- Check Team prerequisites and workspace isolation, then inspect each attempt's process output and report independently.
+
+### Fleet & remote access
+
+- Preserve enrolled worker data when changing server releases and retain terminal history for approved session launches.
+- Preserve saved Jump Host preferences when opening an existing configuration.
+- Verify access to a saved Jump Host from the browser and reject results if its configuration changes during verification.
+
+### History & search
+
+- Browse bounded native Audit records and identify gaps caused by age-based retention.
+
+### Notes & files
+
+- Read loaded native documents and Markdown through the connected server with bounded content access.
+
+### Tools & integrations
+
+- Review Tool Builder drafts in their native pane and keep trial, customization, and activation actions tied to the exact reviewed candidate.
+- Review edits to loaded Music compositions, explicitly approve MIDI imports, and save projects and replacements atomically.
+- Share bounded native score excerpts and inspect existing tool panels through their owned connections.
+
+### Interface & accessibility
+
+- Page through Projects in browser Settings and retain the selected workspace project while changing pages.
+- Keep browser navigation, native panel selections, and recovery controls consistent with their current connection and records.
+- Recover expired browser sign-ins in place and retain terminal state when a connection closes.
+
+### Performance & reliability
+
+- Bind native control requests to the current connection and process, and invalidate stale registrations after reconnects.
+- Improve Linux server recovery checks and keep desktop-only credential review out of standalone Fleet builds.
+- Reduce browser terminal repaint work while keeping resized terminal canvases current.
+- Publish Cell download and changelog aliases while preserving existing update links.
+
 ## 4.2.7 - 2026-12-25 09:33 PST (Pacific)
 
 ### Workspaces & terminals
